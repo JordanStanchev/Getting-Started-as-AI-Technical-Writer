@@ -174,23 +174,19 @@ Before you move on, think about these questions:
 
 All terms below are defined in the [AI Terminology Glossary](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md) — available for download in the Unit 1 course resources.
 
-| Term | What it means |
-|---|---|
-| [Large Language Model (LLM)](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#large-language-model-llm) | An AI system trained on vast amounts of text to understand and generate language |
-| [Generative AI](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#generative-ai-gen-ai) | AI that creates new content, rather than just classifying or searching |
-| [Prompt](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#prompt) | The instruction you give to an AI model |
-| [Hallucination](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#hallucination) | When an AI produces output that sounds correct but has no real source behind it |
-| [Grounding](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#grounding) | Providing the AI with a specific source document so its responses are based on that, not on general training data |
+- **[Large Language Model (LLM)](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#large-language-model-llm)** — An AI system trained on vast amounts of text to understand and generate language
+- **[Generative AI](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#generative-ai-gen-ai)** — AI that creates new content, rather than just classifying or searching
+- **[Prompt](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#prompt)** — The instruction you give to an AI model
+- **[Hallucination](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#hallucination)** — When an AI produces output that sounds correct but has no real source behind it
+- **[Grounding](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md#grounding)** — Providing the AI with a specific source document so its responses are based on that, not on general training data
 
 ---
 
 ## Further Resources
 
-| Resource | What it contains |
-|---|---|
-| [AI Terminology Glossary](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md) | Plain-language definitions of all key AI terms used in this course |
-| [Generative AI Tools Reference Card](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/generative-ai-tools.md) | Overview of available AI tools, free plans, and country availability |
-| [Course Repository](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer) | All downloadable course materials |
+- **[AI Terminology Glossary](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/AI-Terminology-Glossary.md)** — Plain-language definitions of all key AI terms used in this course
+- **[Generative AI Tools Reference Card](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-1-understanding-the-machine/generative-ai-tools.md)** — Overview of available AI tools, free plans, and country availability
+- **[Course Repository](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer)** — All downloadable course materials
 
 ---
 
