@@ -36,7 +36,7 @@ The `course-progress-tracker.md` file in the root is your personal checklist —
 JPDocu School of Technical Writing is founded by **Jordan Stanchev**, a technical communication practitioner with 20+ years of experience, top-rated instructor on Udemy and Udemy Business.
 
 - Website: [www.jpdocu.com](https://www.jpdocu.com)
-- Udemy: [Jordan Stanchev on Udemy](https://www.udemy.com/user/jordan-stanchev/)
+- Udemy: [Jordan Stanchev on Udemy](https://www.udemy.com/user/jordanstanchev/)
 
 *"Technical writing is easy, after all it's just plain docu."*
 
