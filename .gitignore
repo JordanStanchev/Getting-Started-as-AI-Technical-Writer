@@ -1,0 +1,5 @@
+# Instructor-only materials — not for public distribution
+_instructor/
+
+# macOS
+.DS_Store
