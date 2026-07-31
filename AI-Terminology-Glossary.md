@@ -142,6 +142,8 @@ Each entry includes:
 
 ### Prompt Engineering
 
+**Plain English:** The skill of writing instructions to an AI that get you useful results — structuring what you ask so the model understands exactly what you need.
+
 **Definition:** The practice of designing and refining prompts to get better, more reliable output from an AI model. It involves techniques such as specifying a role, providing context, setting constraints, and asking the model to explain its reasoning.
 
 > *"Prompt engineering is the process of structuring an instruction that can be interpreted and understood by a generative AI model."*  
