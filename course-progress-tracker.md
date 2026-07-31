@@ -2,7 +2,7 @@
 ### Your Course Roadmap and Progress Tracker
 
 **JPDocu School of Technical Writing**  
-Course duration: ~60 minutes | Format: Self-paced video
+Course duration: Self-paced | Format: Self-paced video
 
 ---
 
@@ -12,9 +12,9 @@ Each lesson follows the same rhythm:
 
 | | What happens | Your time |
 |---|---|---|
-| **Theory** | Short explanation of one concept | 5 min |
-| **Demo** | Instructor walks through a real example | 5 min |
-| **Your Turn** | You practice the same skill yourself | 5 min |
+| **Theory** | Short explanation of one concept | Short segment |
+| **Demo** | Instructor walks through a real example | Short segment |
+| **Your Turn** | You practice the same skill yourself | Short segment |
 
 Check off each item as you complete it. By the end, you will have produced a real documentation package — the same kind of deliverable you'd deliver at work.
 
@@ -60,7 +60,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 **Alex's situation:** The developer forwarded a 22-page security architecture document instead of scheduling a meeting. It's full of terms Alex has never seen. Reading it will take a full day.
 
-**What you will learn:** What an LLM is, how to use Claude for free, and how to prompt AI to summarise a complex document.
+**What you will learn:** What an LLM is, how to get started with your chosen AI tool for free, and how to prompt AI to summarise a complex document.
 
 ---
 
@@ -74,10 +74,10 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 ---
 
-### Lesson 1.2 — Meet Claude: Free Account, Upload a Document
+### Lesson 1.2 — Meet Your AI Tool: Free Account, Upload a Document
 
-- [ ] **Demo:** Watch the instructor create a free Claude account and upload the architecture document
-- [ ] I understand the difference between the free and paid Claude plan
+- [ ] **Demo:** Watch the instructor create a free account and upload the architecture document
+- [ ] I understand the difference between free and paid AI tool tiers
 - [ ] I know what kinds of documents are safe to upload — and what to never upload
 
 > ⚠️ **Safety reminder:** Never upload documents that contain real customer data, passwords, credentials, or confidential business information. Use only documents your organisation has approved for external sharing — or fictional/training documents like the one used in this course.
@@ -89,11 +89,11 @@ These are real technical writing deliverables. You can keep them as practice sam
 ### Lesson 1.3 — Your Turn: Summarise the Architecture Document
 
 **What you need:**
-- A free Claude account (claude.ai)
+- A free account with your chosen AI tool — the course uses Claude ([claude.ai](https://claude.ai)), but any equivalent tool works
 - The JPDocu SecurePath 2FA Architecture document (download from Unit 1 course resources)
 
 **Steps:**
-1. [ ] Sign up for a free account at claude.ai (or log in)
+1. [ ] Sign up for a free account at your chosen AI tool (or log in)
 2. [ ] Start a new conversation
 3. [ ] Upload the JPDocu SecurePath 2FA Architecture document
 4. [ ] Use this prompt:
@@ -129,7 +129,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 ---
 
-### Lesson 2.2 — Drafting a Procedure with Claude
+### Lesson 2.2 — Drafting a Procedure with AI
 
 - [ ] **Demo:** Watch the instructor draft a step-by-step procedure using a structured prompt
 - [ ] I see how the output changes between a vague prompt and a specific one
@@ -140,11 +140,11 @@ These are real technical writing deliverables. You can keep them as practice sam
 ### Lesson 2.3 — Your Turn: Write a Procedure Draft
 
 **What you need:**
-- Your Claude account
+- Your account with your chosen AI tool
 - A new conversation (no document upload needed)
 
 **Steps:**
-1. [ ] Open a new conversation in Claude
+1. [ ] Open a new conversation in your chosen AI tool
 2. [ ] Write a prompt using the Role + Context + Task + Constraints structure. Use this as your starting point:
 
 > *You are a technical writer at a software company. You are writing for software developers who are new to GitHub and have never set up 2FA before. Write a step-by-step procedure for enabling two-factor authentication (2FA) on a GitHub account. Use numbered steps, active voice, and imperative mood. Maximum 12 steps.*
@@ -178,7 +178,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 - [ ] **Demo:** Watch the instructor apply three refinement prompts to the procedure draft
 - [ ] I see how each prompt improves a specific problem in the document
-- [ ] I see the instructor catch and correct a mistake Claude made
+- [ ] I see the instructor catch and correct a mistake the AI made
 
 ---
 
@@ -186,10 +186,10 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 **What you need:**
 - Your procedure draft from Unit 2
-- Claude (you can continue in the same conversation, or paste your draft into a new one)
+- Your chosen AI tool (you can continue in the same conversation, or paste your draft into a new one)
 
 **Steps:**
-1. [ ] Paste your draft into Claude and apply at least two of these refinement prompts:
+1. [ ] Paste your draft into your chosen AI tool and apply at least two of these refinement prompts:
 
 **Prompt A — Terminology consistency:**
 > *The document uses inconsistent terminology. Standardise all references to "two-factor authentication" — use only the term "2FA" throughout.*
@@ -207,7 +207,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 - [ ] Exercise complete
 
-**Reflect:** Did Claude change anything that was actually wrong? What would you not have caught if you had accepted the output without reading it?
+**Reflect:** Did the AI change anything that was actually wrong? What would you not have caught if you had accepted the output without reading it?
 
 ---
 
@@ -241,7 +241,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 **What you need:**
 - Your refined procedure from Unit 3
-- Claude (new conversation, paste your procedure in)
+- Your chosen AI tool (new conversation, paste your procedure in)
 
 **Steps:**
 1. [ ] Generate release notes using this prompt:
