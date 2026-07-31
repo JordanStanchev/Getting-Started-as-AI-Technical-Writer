@@ -9,6 +9,8 @@
 > This reference card lists the most widely used generative AI tools available today. All of them can help you with technical writing tasks — drafting, summarising, editing, repurposing content. Most have a free plan to get started.
 >
 > The AI landscape changes fast. By the time you read this, new tools may have emerged. What matters is not which tool you use — it is how you use it. The prompting skills you learn in this course apply to all of them.
+>
+> **Note on availability:** Not all tools are accessible in every country. Claude is not available in mainland China, Russia, Iran, and several other countries due to US export regulations. If your preferred tool is unavailable in your location, use any of the alternatives listed in this card — the course exercises work equally well with any of them. If you are based in China, **Kimi**, **Doubao** (ByteDance), and **DeepSeek** are widely used and accessible alternatives that support the same prompting techniques taught in this course.
 
 ---
 
@@ -91,6 +93,30 @@ Meta's open-source large language model family. Unlike the others, Llama is not 
 
 ---
 
+---
+
+### Doubao
+**Company:** ByteDance (China)
+**Website:** https://www.doubao.com
+**Access:** https://www.doubao.com
+**Free plan:** Yes
+**Paid plan:** Available
+
+ByteDance's generative AI product — the same company behind TikTok. One of the most widely used consumer AI tools in China. Strong general-purpose capabilities for text tasks. Recommended for students based in China who cannot access Claude or other US-based tools.
+
+---
+
+### DeepSeek
+**Company:** DeepSeek (China)
+**Website:** https://www.deepseek.com
+**Access:** https://chat.deepseek.com
+**Free plan:** Yes
+**Paid plan:** Available via API
+
+A newer model that gained significant international attention in early 2025 for its strong performance at low cost. Available both in China and internationally. Open-source models also available. A good alternative regardless of location.
+
+---
+
 ## Quick Comparison
 
 | Tool | Company | Country | Free plan | Best for |
@@ -101,6 +127,8 @@ Meta's open-source large language model family. Unlike the others, Llama is not 
 | Copilot | Microsoft | USA | Yes | Microsoft 365 integration |
 | Mistral | Mistral AI | France | Yes | EU data residency, open-source |
 | Kimi | Moonshot AI | China | Yes | Very long documents |
+| Doubao | ByteDance | China | Yes | Widely used in China |
+| DeepSeek | DeepSeek | China | Yes | Strong performance, available globally |
 | Llama | Meta | USA | Yes (open-source) | On-premises, developer use |
 
 ---
