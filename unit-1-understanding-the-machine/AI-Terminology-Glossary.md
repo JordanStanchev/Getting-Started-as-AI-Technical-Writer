@@ -153,6 +153,37 @@ Each entry includes:
 
 ---
 
+### Prompt Chaining
+
+**Plain English:** Breaking a complex task into a sequence of targeted prompts, where the output of each step feeds into the next — instead of asking the AI to fix everything at once.
+
+**Definition:** A prompting technique in which a complex task is decomposed into smaller sequential steps, each handled by a separate focused prompt. The output of each prompt becomes the input for the next. This improves accuracy, verifiability, and control compared to a single complex prompt.
+
+> *"Prompt chaining breaks complex tasks into smaller sequential steps. Each prompt handles one stage, and the output feeds into the next. Use it when a single prompt produces inconsistent results, or when intermediate validation adds value."*
+> — Anthropic, [Best Practices for Prompt Engineering](https://claude.com/blog/best-practices-for-prompt-engineering), 2024
+
+> *"For complex tasks that involve multiple sequential steps, make each step a prompt and chain the prompts together. The output of one prompt becomes the input of the next."*
+> — Google, [Gemini Prompting Introduction](https://ai.google.dev/gemini-api/docs/prompting-intro), 2024
+
+**In your work:** In Unit 3, you use prompt chaining to edit your procedure draft — one pass for terminology, one for step length, one for style. Each pass is narrow, each can be verified, and if the model makes a mistake, you can identify exactly which step introduced the problem.
+
+---
+
+### LAST Check
+
+**Plain English:** A four-point checklist to run after every AI editing pass — Labels, Active voice, Steps, Terminology.
+
+**Definition:** A mnemonic for the four most common errors introduced by AI during document editing. Use it after every prompt in a prompt chaining sequence to verify the output before moving to the next pass.
+
+- **L — Labels:** Verify all user interface labels against the real product. The model may have substituted a plausible but incorrect label.
+- **A — Active voice:** Check that passive constructions have not crept back in. The model may have missed instances.
+- **S — Steps:** Confirm no steps were added that were not in the source material. The model sometimes invents plausible-sounding steps.
+- **T — Terminology:** Verify that all terminology was standardised. The model may have missed buried instances.
+
+**In your work:** Apply the LAST check after every editing prompt in Unit 3. It takes one careful read-through and catches the most common AI editing errors before they reach your users.
+
+---
+
 ### System Prompt
 
 **Definition:** A hidden instruction given to an AI model before the user's conversation begins. System prompts define the model's behaviour, tone, and constraints for a given application. When a company deploys an AI tool for their team, they typically configure a system prompt that sets the rules.

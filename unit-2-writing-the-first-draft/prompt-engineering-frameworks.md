@@ -114,6 +114,25 @@ Prompt engineering is not a new skill. It is applying the skills you already hav
 
 ---
 
+## Going Further — Prompt Chaining
+
+Once you are comfortable writing structured prompts, the next step is **prompt chaining** — breaking a complex task into a sequence of targeted prompts, where the output of each step feeds into the next.
+
+In Unit 3 of this course, you use prompt chaining to edit your procedure draft — one pass for terminology, one for step length, one for style. Each pass is narrow, each can be verified, and errors are isolated to the step where they happen.
+
+All three major AI providers recommend this approach:
+
+**Anthropic:** *"Prompt chaining breaks complex tasks into smaller sequential steps. Each prompt handles one stage, and the output feeds into the next. Use it when a single prompt produces inconsistent results, or when intermediate validation adds value."*
+[Anthropic — Best Practices for Prompt Engineering](https://claude.com/blog/best-practices-for-prompt-engineering)
+
+**Google:** *"For complex tasks that involve multiple sequential steps, make each step a prompt and chain the prompts together. The output of one prompt becomes the input of the next."*
+[Google — Gemini Prompting Introduction](https://ai.google.dev/gemini-api/docs/prompting-intro)
+
+**OpenAI:** Recommends decomposing complex requests into sub-tasks and confirming each is completed before moving to the next.
+[OpenAI — Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering)
+
+---
+
 *© JPDocu Services LTD | JPDocu School of Technical Writing | www.jpdocu.com*
 *"Technical writing is easy, after all it's just plain docu."*
 *Sources verified July 2026*

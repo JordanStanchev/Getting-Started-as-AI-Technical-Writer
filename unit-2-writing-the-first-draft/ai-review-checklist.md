@@ -66,5 +66,9 @@ Check terminology, format, and tone against your style guide. Standardise anythi
 
 ---
 
+> **When editing with AI:** Also apply the LAST check — Labels, Active voice, Steps, Terminology. See the [Prompt Chaining reference card](https://github.com/JordanStanchev/Getting-Started-as-AI-Technical-Writer/blob/main/unit-3-editing-and-refining/prompt-chaining-editing-strategies.md) for details.
+
+---
+
 *© JPDocu Services LTD | JPDocu School of Technical Writing | www.jpdocu.com*
 *"Technical writing is easy, after all it's just plain docu."*
