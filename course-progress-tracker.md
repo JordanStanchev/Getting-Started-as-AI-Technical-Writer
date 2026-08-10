@@ -69,8 +69,9 @@ These are real technical writing deliverables. You can keep them as practice sam
 - [ ] **Theory:** Watch the explanation of what Large Language Models are and what they are good (and not good) at
 - [ ] I can explain in my own words: an LLM is _______________
 - [ ] I understand why LLMs can be wrong, and why I should always verify
+- [ ] I can explain what hallucination is and why it happens
 
-**Key term learned:** LLM (Large Language Model)
+**Key terms learned:** LLM (Large Language Model) · Hallucination
 
 ---
 
@@ -82,7 +83,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 > ⚠️ **Safety reminder:** Never upload documents that contain real customer data, passwords, credentials, or confidential business information. Use only documents your organisation has approved for external sharing — or fictional/training documents like the one used in this course.
 
-**Key term learned:** Prompt
+**Key terms learned:** Prompt · Grounding
 
 ---
 
@@ -94,20 +95,26 @@ These are real technical writing deliverables. You can keep them as practice sam
 
 **Steps:**
 1. [ ] Sign up for a free account at your chosen AI tool (or log in)
-2. [ ] Start a new conversation
-3. [ ] Upload the JPDocu SecurePath 2FA Architecture document
-4. [ ] Use this prompt:
+2. [ ] Start a new conversation — no document upload yet
+3. [ ] Send this prompt and read the response carefully:
 
-> *I am a technical writer and I need to document a new 2FA feature for end users. I have been given this internal security architecture document. Please summarise it in plain English, focusing on: what 2FA is, how it works from a user's perspective, and any terms I will need to explain in the documentation.*
+> *I am a technical writer. Summarise how two-factor authentication works on the JPDocu SecurePath Platform from a user's perspective. Use plain language.*
 
-5. [ ] Read the response. Does it make sense? Is anything unclear?
-6. [ ] Ask one follow-up question. Suggested example:
+   Notice: the output sounds professional but has no real source behind it. This is hallucination.
+
+4. [ ] Open a **new conversation** and upload the JPDocu SecurePath 2FA Architecture document
+5. [ ] Use this prompt:
+
+> *I am a technical writer and I need to document a new two-factor authentication feature for end users. Based only on this document, summarise what two-factor authentication is, how it works from a user's perspective, and list any terms I will need to explain in the documentation. Use plain language.*
+
+6. [ ] Compare the two responses. What changed when you grounded the prompt?
+7. [ ] Ask one follow-up question in the same conversation. Suggested example:
 
 > *Can you explain what TOTP is in one paragraph, using an analogy a non-technical person would understand?*
 
 - [ ] Exercise complete
 
-**Reflect:** What surprised you about the response? Did you notice anything that seemed wrong or uncertain?
+**Reflect:** What was in the first response that turned out to be wrong or unverifiable when compared to the grounded response?
 
 ---
 
@@ -147,7 +154,7 @@ These are real technical writing deliverables. You can keep them as practice sam
 1. [ ] Open a new conversation in your chosen AI tool
 2. [ ] Write a prompt using the Role + Context + Task + Constraints structure. Use this as your starting point:
 
-> *You are a technical writer at a software company. You are writing for software developers who are new to GitHub and have never set up 2FA before. Write a step-by-step procedure for enabling two-factor authentication (2FA) on a GitHub account. Use numbered steps, active voice, and imperative mood. Maximum 12 steps.*
+> *You are a technical writer at a software company. You are writing for software developers who are new to GitHub and have never set up two-factor authentication before. Write a step-by-step procedure for enabling two-factor authentication on a GitHub account. Use numbered steps, active voice, and imperative mood. Maximum 10 steps, otherwise separate the procedure into different topics.*
 
 3. [ ] Read the output and note: what's good? what needs work?
 4. [ ] Optional: change the audience to "non-technical end users" and run the prompt again. Compare the two outputs.
@@ -294,23 +301,12 @@ If all five are checked — you've completed the course.
 | Term | What it means |
 |---|---|
 | LLM | Large Language Model — an AI system trained on large amounts of text to understand and generate language |
+| Hallucination | When an AI produces output that sounds correct but has no real source behind it |
+| Grounding | Providing the AI with a specific source document so its responses are based on that, not on general training data |
 | Prompt | The instruction you give an AI — your primary tool for getting useful output |
 | Prompt engineering | The practice of writing clear, structured prompts to get better AI output |
 | Content reuse | Using one source document to produce multiple deliverables for different audiences |
 | Single-sourcing | Writing content once and repurposing it across formats and channels |
 
----
-
-## What Comes Next
-
-This course is the first step. Here is where to go from here:
-
-**[Intelligent Content: Writing for Humans and Machines](https://www.udemy.com/user/jordan-stanchev/)**  
-Learn how to structure your documentation so both human readers and AI systems can use it effectively.
-
-**[AI Product Expert: Build a Custom Q&A Bot in 90 Minutes](https://www.udemy.com/user/jordan-stanchev/)**  
-Build the RAG system that turns your documentation into an AI-powered Q&A assistant.
-
----
 
 *© JPDocu Services LTD | JPDocu School of Technical Writing*
